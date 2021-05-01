@@ -2,8 +2,10 @@
 The purpose of this wiki is to define the functionality of the various plugins within this test-bed.
 There are a number of plugins that have documentation.
 
+This wiki was designed to be navigated through links clicked within the page rather than the "Pages" option to the side, but you're free to use that if you prefer to jump straight to a page you know you're looking for.
+
 ---
-- [Base/Core/Common plugin](./)(wip)
+- [Base/Core/Common plugin](./BASE_Home)
 
 - [JABS](./JABS_Home)
 
