@@ -1,4 +1,11 @@
 # Base/Core/Common plugin
+
+```
+J-Base.js
+```
+
+[Direct link to the code](https://github.com/je-can-code/rmmz/blob/master/test-bed/js/plugins/J-Base.js)
+
 ## Non-Developer Overview
 This plugin is the base/core/common plugin leveraged by just about every single plugin I've written. This means that it is not only _required_, but likely needs to come before every other plugin written by me.
 
