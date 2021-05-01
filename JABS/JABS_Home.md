@@ -4,4 +4,4 @@ Welcome to the homepage of the JABS wiki.
 
 See below for links to different pages:
 
-- [Input Mapping](./InputMapping.md)
+- [Input Mapping](./InputMapping)
