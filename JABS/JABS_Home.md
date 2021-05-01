@@ -6,7 +6,7 @@ J-ABS.js
 [Direct link to the code](https://github.com/je-can-code/rmmz/blob/master/test-bed/js/plugins/J-ABS.js)
 
 ---
-![gigashock](/images/gigashock.png)
+![gigashock](./images/gigashock.png)
 
 ---
 ## Non-developer Overview
