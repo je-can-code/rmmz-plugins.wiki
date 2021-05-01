@@ -1,3 +1,3 @@
 just testing links
 
-![GamepadInputDiagram](/images/gamepadInput.png)
+![GamepadInputDiagram](./images/gamepadInput.png)
