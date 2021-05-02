@@ -9,6 +9,8 @@ The `action id` represents the event id that will be the visual representation o
 The `action id` would be determined by you, the RM dev, from the event id that you desire a skill to use visually from the action map.
 You can have re-use actions for multiple skills.
 
+> It is important to note that actions generated from the "action map" will also follow their designated move route, allowing you to create complex actions that do crazy stuff like follow the player or wiggle randomly across the screen.
+
 **Syntax**:
 ```html
 <actionId: eventIdFromActionMap>
