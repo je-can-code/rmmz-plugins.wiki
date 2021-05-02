@@ -20,7 +20,7 @@ eventIdFromActionMap = a number that maps to the event id on the action map.
 <actionId: 4>
 - This skill will have the visual representation of event id 4 from the action map.
 ```
-![action id to event showing](./actionIdToEvent.png)
+![action id to event showing](./images/actionIdToEvent.png)
 
 Applicable to:
 - Skills
