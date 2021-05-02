@@ -17,7 +17,6 @@ Using this engine will enable you, the RM dev, to create a game where battles ta
 JABS is a complex and ridiculously long chunk of code that allows users to build ABS games. There are a whole slew of various features built into the engine that leverage the `J-Base` plugin. The underlying concept is that each event that the user wants to become an enemy becomes bound to a `JABS_Battler` class that links a `Game_CharacterBase` (such as `Game_Event` or `Game_Player`) to a corresponding instance of the `Game_Battler` (such as `Game_Actor` or `Game_Enemy`). Much of the logic lives inside of the `JABS_Battler` class, though the puppet-master that controls all AI on the map is the static class of `JABS_AiManager`. In addition to that, the `Game_BattleMap` class was built to support the management of the orchestration of communication between the engine and the RM system, such as enable/disabling it, refreshing the sprites, deleting events, etc.
 
 ---
-
 ## JABS Documentation
 See below for various links that will spell out the finer details of the functionality, like what the innumerable tags each do, or what the mapping is, or how to build a skill, etc.
 - [What buttons do what?](./JABS_InputMapping)
