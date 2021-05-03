@@ -905,8 +905,6 @@ Applicable to:
 
 Does not affect the player-controlled character.
 
-> When AI for allies is implemented, this will apply to actors as well.
-
 **Syntax**:
 ```html
 <prepare: prepareFrames>
